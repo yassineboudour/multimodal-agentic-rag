@@ -1,0 +1,12 @@
+# ChromaDB / SQLite generated index
+rag_multimodal/chroma_db/
+*.sqlite
+*.sqlite3
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
